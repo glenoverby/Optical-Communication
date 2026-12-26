@@ -2,8 +2,26 @@
 
 This repository has information about my optical communications projects.
 
-The primary receiver I've been using is based on a PD49pi sensor, an  Opa350
-Transimpedance amplifier, and a TDA2050 audio amplifier. 
+The primary receiver I've been using is based on a PD49pi sensor, an Opa350
+Transimpedance amplifier, and a TDA2050 audio amplifier.
+It uses a Sony Delta 88 projection TV lens (3.5" diameter).
+This system has performed well, with my longest contact being 41km
+(second longest is 23km).
+
+![Block diagram of the receiver](Pictures/Block.jpg)
+
+My second receiver is pretty much identical.
+
+My third receiver is a 100mm (4") fresnel lens with a 50mm focal length. For a
+receiver it uses a
+[KA7OEI/K7RJ Optical Detector](https://www.modulatedlight.org/optical_comms/k7rj/k7rj_rxv3.html). The sensor is a BPW-34 and it has a MA2-S audio amplifier.
+This system also heard signals at 41km.
+
+My fourth receiver is a 100mm (4") fresnel lens with a 120mm focal length.
+It uses a BPW-34 sensor, an Opa350 TIA and a MA2-S audio amplifier.
+
+My fifth recevier is a 8.5" x 11" fresnel lens. It currently uses an OPT-101
+receiver. With this big lens, I believe I've heard sun noise off of Jupiter.
 
 ## Opa350
 I bought a board with an Opa350 on ebay, and reverse engineered it
